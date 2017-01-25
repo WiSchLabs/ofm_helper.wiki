@@ -25,5 +25,6 @@
 
 # Daten in Docker-Container importieren
 * die zuvor exportierten Daten in den Container kopieren: `docker cp ./all.json ofmhelper_django_1:/tmp/all.json`
+* verbinde dich wieder zum django Container: `docker exec -it ofmhelper_django_1 bash`
 * die Daten in die Applikation importieren: `./manage.py loaddata /tmp/all.json`
 * Fertig :)
