@@ -6,7 +6,7 @@
 * liste die laufenden Docker Container auf `docker ps` und finde den django container
 * verbinde dich auf den Container: `docker exec -it ofmhelper_django_1 bash`
 * zunächst die Datenbank initialisieren: `./manage.py migrate`
-* zur PostgreSQL verbinden:
+* danach kannst du den Container wieder verlassen und dich zur PostgreSQL verbinden:
   da der Port nach außen sichtbar ist, kannst du von deinem Hostsystem aus einfach das hier machen `psql -h localhost -p 5432 -U postgres`
 * bestehende Daten im Container löschen: (Statements einzeln ausführen)
 
